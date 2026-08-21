@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+.clock {
+  font-family: "DSEG7-Classic";
+  /* font-size: 80px; */
+  /* color: red; */
+}
 
 /* :root {
   --text: #6b6375;
