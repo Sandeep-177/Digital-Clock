@@ -6,6 +6,13 @@
   /* color: red; */
 }
 
+.periods{
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 600;
+}
+.test{
+  background-color: rgb(69, 66, 66);
+}
 /* :root {
   --text: #6b6375;
   --text-h: #08060d;
